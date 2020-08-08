@@ -32,6 +32,8 @@ You should see the above
 
 
 **Thank you for viewing and you can shoot me a DM on discord if needed, IceyyM8#0816**
+_Sorry the wiki is messy, it's 6AM_
+_Also C# is better than lua @Astra_
 
 
 
