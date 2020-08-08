@@ -13,8 +13,7 @@ _I decided to release a launcher I created some time ago, have at it and read be
 9. You can edit __ip__ to be the IP and port of your server, __discordLink__ and __websiteLink__, I wouldn't advise editing more.
 10. To add a custom back ground go to __Form1.cs [Design]__ in the top and click on the background.
 11. ![](https://i.gyazo.com/7625f4cd1a8442d3abcd2830f472ccd8.png)
-
-You should see the above
+You should see this
 12. Find __BackgroundImage__ in the __Appeareance__ category/property.
 13. Click on it and click the __3__ dots to the far left of the image name.
 14. A box should pop up, to import an image click the circle next to __Local Resource__ then __import__ and then import the image (1920x1080)
