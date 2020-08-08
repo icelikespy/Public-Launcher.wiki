@@ -10,16 +10,16 @@ _I decided to release a launcher I created some time ago, have at it and read be
 6. On the left is solution explorer, in this double click __Form1.cs__, if you dont have solution explorer click __Ctrl+Alt+L__.
 7. Double Click any button inside the view of the application, for example double click __Show players Online__.
 8. This is the code portion/backend scroll all the way to the top and see the variables.
-9. You can edit __ip__ to be the IP and port of your server, __discordLink__ and __websiteLink__, I wouldnt advise editing more.
+9. You can edit __ip__ to be the IP and port of your server, __discordLink__ and __websiteLink__, I wouldn't advise editing more.
 10. To add a custom back ground go to __Form1.cs [Design]__ in the top and click on the background.
-11. ![You should see this](https://gyazo.com/7625f4cd1a8442d3abcd2830f472ccd8)
+11. ![You should see this](https://i.gyazo.com/7625f4cd1a8442d3abcd2830f472ccd8.png)
 12. Find __BackgroundImage__ in the __Appeareance__ category/property.
 13. Click on it and click the __3__ dots to the far left of the image name.
 14. A box should pop up, to import an image click the circle next to __Local Resource__ then __import__ and then import the image (1920x1080)
 15. Click __Ok__ when the image appeares, the background should be set.
 
 **Building the application**
-![1. Go to this and change it from __Debug__ to __Release__](https://imgur.com/7jZiGnF).
+![1. Go to this and change it from __Debug__ to __Release__](https://i.imgur.com/7jZiGnF.png).
 2. Go to __build__ at the top and click __Build solution__.
 3. The terminal will tell you where the .exe is usually in __PublicLauncher-Master/XenLauncherGradient/bin/Release__ .
 4. Only things needed to be kept here is __Xen-launcher.exe (Can be renamed), Newtonsoft.json.dll__.
