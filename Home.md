@@ -1,2 +1,2 @@
 # Welcome to the PublicLauncher wiki!
-## On your left go to 
+## On your Right go to __Full Wiki__
