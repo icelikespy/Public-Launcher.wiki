@@ -29,6 +29,7 @@ You should see this
 5. Give the neat new launcher to who-ever you desire.
 
 **Credits**
+
 ラクーン#0001 on Discord for helping me with WebAPI fetching, huge help
 
 
