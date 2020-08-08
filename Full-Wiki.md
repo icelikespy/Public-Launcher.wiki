@@ -13,6 +13,7 @@ _I decided to release a launcher I created some time ago, have at it and read be
 9. You can edit __ip__ to be the IP and port of your server, __discordLink__ and __websiteLink__, I wouldn't advise editing more.
 10. To add a custom back ground go to __Form1.cs [Design]__ in the top and click on the background.
 11. ![](https://i.gyazo.com/7625f4cd1a8442d3abcd2830f472ccd8.png)
+
 You should see the above
 12. Find __BackgroundImage__ in the __Appeareance__ category/property.
 13. Click on it and click the __3__ dots to the far left of the image name.
@@ -20,7 +21,8 @@ You should see the above
 15. Click __Ok__ when the image appeares, the background should be set.
 
 **Building the application**
-![](https://i.imgur.com/7jZiGnF.png).
+![](https://i.imgur.com/7jZiGnF.png)
+
 1. Go to this and change it from __Debug__ to __Release__
 2. Go to __build__ at the top and click __Build solution__.
 3. The terminal will tell you where the .exe is usually in __PublicLauncher-Master/XenLauncherGradient/bin/Release__ .
@@ -32,7 +34,9 @@ You should see the above
 
 
 **Thank you for viewing and you can shoot me a DM on discord if needed, IceyyM8#0816**
+
 _Sorry the wiki is messy, it's 6AM_
+
 _Also C# is better than lua @Astra_
 
 
