@@ -16,8 +16,10 @@ _I decided to release a launcher I created some time ago, have at it and read be
 You should see this
 12. Find __BackgroundImage__ in the __Appeareance__ category/property.
 13. Click on it and click the __3__ dots to the far left of the image name.
-14. A box should pop up, to import an image click the circle next to __Local Resource__ then __import__ and then import the image (1920x1080)
-15. Click __Ok__ when the image appeares, the background should be set.
+14. To change to title click on where it says __Xen__, same spot where you found the background scroll down and find __Text__ and change it to whateever
+15. To change the server name click on __Xen Dev__ and do the same
+16. A box should pop up, to import an image click the circle next to __Local Resource__ then __import__ and then import the image (1920x1080)
+17. Click __Ok__ when the image appeares, the background should be set.
 
 **Building the application**
 ![](https://i.imgur.com/7jZiGnF.png)
